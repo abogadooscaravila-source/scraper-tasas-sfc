@@ -1,0 +1,17 @@
+{
+  "name": "liquidador-tbc-scraper",
+  "version": "1.0.0",
+  "description": "Microservicio scraper TBC – Superfinanciera de Colombia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
