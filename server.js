@@ -22,7 +22,7 @@ let manualOverride = null;
 
 // ── Fallback hardcodeado (último valor conocido) ──────────────────────────────
 // Actualizar manualmente si la SFC cambia la tasa y el scraping sigue fallando.
-const FALLBACK = { year: 2025, month: 4, tbc_ea: 14.04 };
+const FALLBACK = { year: 2026, month: 5, tbc_ea: 18.78 };
 
 // ── HTTP agent (ignora SSL de la SFC) ─────────────────────────────────────────
 const httpsAgent = new https.Agent({ rejectUnauthorized: false });
